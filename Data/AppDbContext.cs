@@ -9,6 +9,8 @@ namespace Parcial2DDA.Data
         {
         }
 
-        public DbSet<Ejemplo> Ejemplos { get; set; }
+        public DbSet<Lectura> Lecturas { get; set; }
+        public DbSet<Producto> Productos { get; set; }
+        public DbSet<CompraCompletada> ComprasCompletadas { get; set; }
     }
 }

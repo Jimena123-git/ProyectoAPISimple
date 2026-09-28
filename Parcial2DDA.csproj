@@ -7,6 +7,17 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="RequestDtos\**" />
+    <Compile Remove="ResponseDtos\**" />
+    <Content Remove="RequestDtos\**" />
+    <Content Remove="ResponseDtos\**" />
+    <EmbeddedResource Remove="RequestDtos\**" />
+    <EmbeddedResource Remove="ResponseDtos\**" />
+    <None Remove="RequestDtos\**" />
+    <None Remove="ResponseDtos\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.22" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.22" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.22">
@@ -14,11 +25,6 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="RequestDtos\" />
-    <Folder Include="ResponseDtos\" />
   </ItemGroup>
 
 </Project>
